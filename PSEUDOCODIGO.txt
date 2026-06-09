@@ -1,0 +1,10 @@
+INICIO
+
+CadastrarLivro()
+CadastrarUsuario()
+
+SE livro_disponivel
+    RealizarEmprestimo()
+FIMSE
+
+FIM
